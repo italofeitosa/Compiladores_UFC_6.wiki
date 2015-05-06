@@ -99,7 +99,7 @@ Como principal avanço temos a implementação dos registros de ativação e na 
 
 Gustavo Monteiro
 
-     Inicio da tradução do código intermediário: Translate e Visitor.
+     Inicio da tradução do código intermediário.
      Correção de Bugs
 
 Ítalo Feitosa
