@@ -33,5 +33,5 @@ A equipe não entregou o modulo da primeira entrega, sendo principal motivo a co
 
 **Principais Dificuldades**
 
-A equipe encontrou dificuldades nos aspectos técnicos da linguagem MiniJava, assim como a configuração do ambiente para o desenvolvimento do projeto. As principais dificuldades encontradas pela equipe foram a ambientação com a linguagem erros após a configuração do ambiente de desenvolvimento. 
+A equipe encontrou dificuldades nos aspectos técnicos da linguagem MiniJava, assim como a configuração do ambiente para o desenvolvimento do projeto. As principais dificuldades encontradas pela equipe foram a ambientação com a linguagem e erros após a configuração do ambiente de desenvolvimento. 
  
