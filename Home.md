@@ -15,7 +15,7 @@ O projeto tem como objetivo por em pratica os conceitos teóricos das disciplina
 
 ### Forma de Acompanhamento do Projeto
 
-O projeto será composto por 5 entregas perióticas, no caso a integração desses 5 modulos. As entregas serão acompanhadas pelo professor, 
+O projeto será composto por 5 entregas perióticas, no caso a integração desses 5 modulos. As entregas serão acompanhadas pelo professor, durante as entregas serão questionados dificuldades, avanços no projeto e orientações, assim as etapas de acompanhamento são:
 
 1. Análise Léxica, Sintática e Análise Semântica do Compilador 
 1. Árvore Sintática Abstrata, Tabela de Símbolos e Verificação de Tipos
