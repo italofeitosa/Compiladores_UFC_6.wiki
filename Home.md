@@ -29,6 +29,8 @@ A equipe optou por utilizar a IDE Eclipse, o pluguin do JavaCC(MiniJava) e como 
 
 **1. Análise Léxica, Sintática e Análise Semântica do Compilador** 
 
+Data: 23/03/2015
+
 A equipe não entregou o modulo da primeira entrega, sendo principal motivo a configuração de ambiente, então resultou em um atraso.
 
 * **Principais Dificuldades**
@@ -36,6 +38,8 @@ A equipe não entregou o modulo da primeira entrega, sendo principal motivo a co
 A equipe encontrou dificuldades nos aspectos técnicos da linguagem MiniJava, assim como a configuração do ambiente para o desenvolvimento do projeto. As principais dificuldades encontradas pela equipe foram a ambientação com a linguagem e erros após a configuração do ambiente de desenvolvimento. 
 
 **2. Árvore Sintática Abstrata, Tabela de Símbolos e Verificação de Tipos.**
+
+Data: 15/04/2015
  
 A equipe entregou o modulo da segunda entrega completa e recuperou o atraso gerado da primeira entrega, tornando o acompanhamento das entregas na data correta.
 
@@ -45,29 +49,31 @@ A equipe conseguiu se ambientar com a linguagem MiniJava e configurar o Ambiente
 
 * **Contribuição dos Membros**
 
-Gustavo
+
+Gustavo Monteiro
 
      Criação do main e goal.
      Criação da tabela de simbolos
      Correção de Bugs
 
-Ítalo
+Ítalo Feitosa
 
      Criação do Projeto no GitHub
      Criação do Analisador Lexico do minijava.
      Criação dos Visitors
      Correção de Bugs
 
-Kevin
+Kevin Barros
 
      Criação de Classe de teste, para executar o teste de analise lexica, sintatica e semantica. Chamada do viisitor para testar a tabela de simbolos e arvore sintatica.
      Correção de Bugs
 
-Mário
+Mário Moreira
 
      Criação dos Tokens Minijava.
      Extensão do MiniJavaLexer para criar o Parser.
      Correção de Bugs
+
 
 
 * **Principais Dificuldades**
@@ -76,3 +82,46 @@ Mário
      * Implementação dos Visitors. (Forma de compatibilidade com as classes abstratas na hora de implementar os métodos)
      * Quantidade de código a ser implementados, pois precisava de bastante percepção.
      * Por ser bastante complexa a entrega o tempo não ajudou muito. 
+
+
+**3. Registros de ativação e Tradução para o código intermediário1.** 
+
+Data 06/05/2015
+
+A equipe está implementando o módulo da terceira entrega, assim integrando com módulos jé implementados anteriormente.
+
+* **Principais Avanços**
+
+Como principal avanço temos a implementação dos registros de ativação e na geração de código intermediário. Com isso efetuamos mais uma integração de modulo para o compilador.
+
+* **Contribuição dos Membros**
+
+
+Gustavo Monteiro
+
+     Inicio da tradução do código intermediário: Translate e Visitor.
+     Correção de Bugs
+
+Ítalo Feitosa
+
+     Criação da Wiki do Projeto
+     Criação do Relatorio de Atividades, Procedimentos e Acompanhamento do Projeto.
+     Correção de Bugs
+
+Kevin Barros
+
+     Organização das Classes do livro.
+     Remoção das partes desnecessárias.
+     Correção de Bugs
+
+Mário Moreira
+
+     Criação dos Registros de Ativação.
+     Correção de Bugs
+
+
+* **Principais Dificuldades**
+
+     * Problemas com permissões com sistemas de arquivos. Dificuldades na escrita de arquivos criados por membros da equipe.
+     * Problemas com o git no caso um revert ocorrido de um commit.
+     * Ambientação com a wiki do GitHub
