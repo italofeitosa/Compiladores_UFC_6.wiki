@@ -41,7 +41,7 @@ A equipe entregou o modulo da segunda entrega completa e recuperou o atraso gera
 
 * **Principais Avanços**
 
-A equipe conseguiu se ambientar com a linguagem MiniJava e configurar o Ambiente de desenvolvimento retirando todos os erros. Após a ambientação da equipe, as entregas atrasadas foram implementadas e integradas com a segunda entrega, assim todas as entregas estão no acompanhamento correto.
+A equipe conseguiu se ambientar com a linguagem MiniJava e configurar o Ambiente de envolvimento retirando todos os erros. Após a ambientação da equipe, as entregas atrasadas foram implementadas e integradas com a segunda entrega, assim todas as entregas estão no acompanhamento correto.
 
 * **Contribuição dos Membros**
 
@@ -50,3 +50,4 @@ A equipe conseguiu se ambientar com a linguagem MiniJava e configurar o Ambiente
      * Corrigir erros do Ambiente de desenvolvimento, no caso Eclipse com plugin do JavaCC.
      * Implementação da árvore sintática abstrata.(Sendo implementa com sucesso) 
      * Implementação dos Visitors. (Forma de compatibilidade com as classes abstratas na hora de implementar os métodos)
+     * Quantidade de código a ser implementados, pois precisava de bastante percepção 
