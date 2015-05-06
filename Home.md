@@ -25,7 +25,7 @@ O projeto será composto por 5 entregas  periódicas, no caso serão entregues 5
 
 ### Acompanhamentos
 
-A equipe optou por utilizar a IDE Eclipse, o pluguin do JavaCC(MiniJava) e como repositório o GitHub.
+* **A equipe optou por utilizar a IDE Eclipse, o pluguin do JavaCC(MiniJava) e como repositório o GitHub.**
 
 **1. Análise Léxica, Sintática e Análise Semântica do Compilador** 
 
@@ -158,7 +158,8 @@ Mário Moreira
 
 
 
-5. Análise de Longevidade e Alocação de Registradores.
+
+**5. Análise de Longevidade e Alocação de Registradores.**
 
 Data 17/06/2015
 
