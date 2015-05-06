@@ -45,9 +45,34 @@ A equipe conseguiu se ambientar com a linguagem MiniJava e configurar o Ambiente
 
 * **Contribuição dos Membros**
 
+Gustavo
+
+     Criação do main e goal.
+     Criação da tabela de simbolos
+     Correção de Bugs
+
+Ítalo
+
+     Criação do Projeto no GitHub
+     Criação do Analisador Lexico do minijava.
+     Criação dos Visitors
+     Correção de Bugs
+
+Kevin
+
+     Criação de Classe de teste, para executar o teste de analise lexica, sintatica e semantica. Chamada do viisitor para testar a tabela de simbolos e arvore sintatica.
+     Correção de Bugs
+
+Mário
+
+     Criação dos Tokens Minijava.
+     Extensão do MiniJavaLexer para criar o Parser.
+     Correção de Bugs
+
 
 * **Principais Dificuldades**
      * Corrigir erros do Ambiente de desenvolvimento, no caso Eclipse com plugin do JavaCC.
      * Implementação da árvore sintática abstrata.(Sendo implementa com sucesso) 
      * Implementação dos Visitors. (Forma de compatibilidade com as classes abstratas na hora de implementar os métodos)
-     * Quantidade de código a ser implementados, pois precisava de bastante percepção 
+     * Quantidade de código a ser implementados, pois precisava de bastante percepção.
+     * Por ser bastante complexa a entrega o tempo não ajudou muito. 
