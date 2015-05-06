@@ -125,3 +125,64 @@ Mário Moreira
      * Problemas com permissões com sistemas de arquivos. Dificuldades na escrita de arquivos criados por membros da equipe.
      * Problemas com o git no caso um revert ocorrido de um commit.
      * Ambientação com a wiki do GitHub
+
+
+**4. Blocos Básicos e Traços e Seleção de Instruções.**
+
+Data 25/05/2015
+
+Ainda em analise.
+
+* **Principais Avanços**
+
+* **Contribuição dos Membros**
+
+Gustavo Monteiro
+
+
+
+Ítalo Feitosa
+
+
+
+Kevin Barros
+
+
+
+Mário Moreira
+
+    
+
+
+* **Principais Dificuldades**
+
+
+
+5. Análise de Longevidade e Alocação de Registradores.
+
+Data 17/06/2015
+
+Ainda em analise.
+
+* **Principais Avanços**
+
+* **Contribuição dos Membros**
+
+Gustavo Monteiro
+
+
+
+Ítalo Feitosa
+
+
+
+Kevin Barros
+
+
+
+Mário Moreira
+
+    
+
+
+* **Principais Dificuldades**
