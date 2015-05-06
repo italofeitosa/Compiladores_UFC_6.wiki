@@ -88,7 +88,7 @@ Mário Moreira
 
 Data 06/05/2015
 
-A equipe está implementando o módulo da terceira entrega, assim integrando com módulos jé implementados anteriormente.
+A equipe está implementando o módulo da terceira entrega, assim integrando com módulos jé implementados anteriormente. A equipe implementou os Frames, mas o código intermediário possui erros.
 
 * **Principais Avanços**
 
@@ -125,6 +125,7 @@ Mário Moreira
      * Problemas com permissões com sistemas de arquivos. Dificuldades na escrita de arquivos criados por membros da equipe.
      * Problemas com o git no caso um revert ocorrido de um commit.
      * Ambientação com a wiki do GitHub
+     * Tivemos problemas na implementação do código intermediário. 
 
 
 **4. Blocos Básicos e Traços e Seleção de Instruções.**
