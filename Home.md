@@ -25,4 +25,13 @@ O projeto será composto por 5 entregas  periódicas, no caso serão entregues 5
 
 ### Acompanhamentos
 
+A equipe optou por utilizar a IDE Eclipse, o pluguin do JavaCC(MiniJava) e como repositório o GitHub.
+
+**1. Análise Léxica, Sintática e Análise Semântica do Compilador** 
+
+A equipe não entregou o modulo da primeira entrega, sendo principal motivo a configuração de ambiente, então resultou em um atraso.
+
+**Principais Dificuldades**
+
+A equipe encontrou dificuldades nos aspectos técnicos da linguagem MiniJava, assim como a configuração do ambiente para o desenvolvimento do projeto. As principais dificuldades encontradas pela equipe foram a ambientação com a linguagem erros após a configuração do ambiente de desenvolvimento. 
  
