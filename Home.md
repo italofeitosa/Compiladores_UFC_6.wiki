@@ -17,11 +17,11 @@ O projeto tem como objetivo por em pratica os conceitos teóricos das disciplina
 
 O projeto será composto por 5 entregas  periódicas, no caso serão entregues 5 módulos de forma incremental. As entregas serão acompanhadas pelo professor. Durante as entregas serão questionados dificuldades, avanços no projeto e são dadas orientações. As etapas de acompanhamento são:
 
-1. Análise Léxica, Sintática e Análise Semântica do Compilador 
-1. Árvore Sintática Abstrata, Tabela de Símbolos e Verificação de Tipos
+1. Análise Léxica, Sintática e Análise Semântica do Compilador. 
+1. Árvore Sintática Abstrata, Tabela de Símbolos e Verificação de Tipos.
 1. Registros de ativação e Tradução para o código intermediário1. 
-1. Blocos Básicos e Traços e Seleção de Instruções
-1. Análise de Longevidade e Alocação de Registradores
+1. Blocos Básicos e Traços e Seleção de Instruções.
+1. Análise de Longevidade e Alocação de Registradores.
 
 ### Acompanhamentos
 
@@ -31,7 +31,22 @@ A equipe optou por utilizar a IDE Eclipse, o pluguin do JavaCC(MiniJava) e como 
 
 A equipe não entregou o modulo da primeira entrega, sendo principal motivo a configuração de ambiente, então resultou em um atraso.
 
-**Principais Dificuldades**
+* **Principais Dificuldades**
 
 A equipe encontrou dificuldades nos aspectos técnicos da linguagem MiniJava, assim como a configuração do ambiente para o desenvolvimento do projeto. As principais dificuldades encontradas pela equipe foram a ambientação com a linguagem e erros após a configuração do ambiente de desenvolvimento. 
+
+**2. Árvore Sintática Abstrata, Tabela de Símbolos e Verificação de Tipos.**
  
+A equipe entregou o modulo da segunda entrega completa e recuperou o atraso gerado da primeira entrega, tornando o acompanhamento das entregas na data correta.
+
+* **Principais Avanços**
+
+A equipe conseguiu se ambientar com a linguagem MiniJava e configurar o Ambiente de desenvolvimento retirando todos os erros. Após a ambientação da equipe, as entregas atrasadas foram implementadas e integradas com a segunda entrega, assim todas as entregas estão no acompanhamento correto.
+
+* **Contribuição dos Membros**
+
+
+* **Principais Dificuldades**
+     * Corrigir erros do Ambiente de desenvolvimento, no caso Eclipse com plugin do JavaCC.
+     * Implementação da árvore sintática abstrata.(Sendo implementa com sucesso) 
+     * Implementação dos Visitors. (Forma de compatibilidade com as classes abstratas na hora de implementar os métodos)
