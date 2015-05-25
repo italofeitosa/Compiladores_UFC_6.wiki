@@ -132,31 +132,43 @@ Mário Moreira
 
 Data 25/05/2015
 
-Ainda em analise.
+A equipe começou a implementar o módulo da quarta entrega, conseguindo remover alguns erros da entrega passada, assim corrigindo o código intermediário. Inicio da implementação das árvores canônicas, mas não conseguimos finalizar a Seleção de Instruções.
 
 * **Principais Avanços**
+
+
+Corrigir bugs da entrega passada como do código intermediário, Conseguimos avançar e ficar condizente a 3° entrega. Iniciamos a implementação dos Blocos Básicos.
 
 * **Contribuição dos Membros**
 
 Gustavo Monteiro
 
+     * Correção de bugs nas entregas anteriores.
 
 
 Ítalo Feitosa
 
-
+     * Criação do Relatório de atividades da 4° Entrega
+     * Classes de selecao de instrução adicionadas.
 
 Kevin Barros
 
+     * Classes de selecao de instrução adicionadas.
+     * Correção de bugs nas entregas anteriores.
 
 
 Mário Moreira
+
+     * Correçao de bugs do código intermediário e adição das classes da árvore canônica.
+     * Correção das classes com erros.
 
     
 
 
 * **Principais Dificuldades**
 
+
+O código é bastante complexo, no que demandou bastante tempo, assim como a compreenção para implementação. Problemas com a internet no que dificultou a comunicação da equipe e atrasando o desemvolvimento do trabalho.
 
 
 
