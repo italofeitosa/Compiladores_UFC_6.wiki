@@ -159,7 +159,7 @@ Kevin Barros
 
 Mário Moreira
 
-     * Correçao de bugs do código intermediário e adição das classes da árvore canônica.
+     * Correção de bugs do código intermediário e adição das classes da árvore canônica.
      * Correção das classes com erros.
 
     
@@ -176,9 +176,13 @@ O código é bastante complexo, no que demandou bastante tempo, assim como a com
 
 Data 17/06/2015
 
-Ainda em analise.
+A equipe começou a implementar o módulo da quinta entrega com as classes do livro, como a entrega passada ocorreram muito bugs, então cocamos em corrgir erros da entrega passada, assim conseguindo consertar o código. 
 
 * **Principais Avanços**
+
+Corrigir bugs da entrega passada como do código Blocos Básicos e Traços e Seleção de Instruções, Conseguimos avançar e ficar condizente a 4° entrega. Iniciamos a implementação dos Análise de Longevidade.
+
+
 
 * **Contribuição dos Membros**
 
@@ -186,7 +190,16 @@ Gustavo Monteiro
 
 
 
+     * Criação e Revisão do Relatŕio  de Atividades da  5° entrega.
+     * Revisaõ de código
+
+
+
 Ítalo Feitosa
+
+
+     * Commit inicial da parte 5 (Alocação de Registradores)
+     * Criação do Relatório de atividades da 5° Entrega
 
 
 
@@ -194,9 +207,22 @@ Kevin Barros
 
 
 
+     * Correção de bug das classes Translate
+     * Correção de bugfix do Mipsframe
+
+
 Mário Moreira
 
+
+
+     * Correção de bugs
+     * Commits da parte Inicial de Alocação de Registro
     
 
 
 * **Principais Dificuldades**
+
+Como principal dificuldade  foi a integração com os módulos anteriores, por um problema na parte anterior, assim não conseguimos testar.
+
+
+**6. Análise Final do Trabalho.**
