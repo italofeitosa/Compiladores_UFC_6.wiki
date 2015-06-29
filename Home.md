@@ -226,3 +226,27 @@ Como principal dificuldade  foi a integração com os módulos anteriores, por u
 
 
 **6. Análise Final do Trabalho.**
+
+* **Relatório**
+
+Conseguimos implementar quatro módulos e iniciamos o último, mas com alguns erros. A integração de todos os módulos não foi realizada com sucesso, pois o módulo que contém o Type Checking existem alguns erros que a equipe não conseguiu localizar e corrigir a tempo.
+Os módulos de Análise Léxica, Sintática, Análise Semântica, Árvore Sintática Abstrata e Tabela de Símbolos do compilador estão completamente integradas sem nenhum bug encontrado. Os demais módulos estão implementados, mas não estão totalmente integrados, e, por isso, não está buildando corretamente. 
+
+
+* **Testes Realizado no Código**
+
+
+     * Análise Léxica, Sintática e Análise Semântica do Compilador. (Testes realizados, estão tudo ok)
+
+     * Árvore Sintática Abstrata, Tabela de Símbolos e Verificação de Tipos. (Testes realizados, estão tudo ok, exceto pela Verificação de Tipos)
+
+     * Registros de ativação e Tradução para o código intermediário. (Testes realizados, mas apresenta erros pela falta de integração dos módulos)
+
+     * Blocos Básicos e Traços e Seleção de Instruções. (Testes realizados, mas apresenta erros pela falta de integração dos módulos)
+
+     * Análise de Longevidade e Alocação de Registradores. (Testes não realizados)
+
+
+* **Principais Dificuldades**
+
+Como principal dificuldade encontrada pela equipe em geral, foi a integração de todos os módulos, devida a grande complexidade de implementação do compilador. As informações na literatura são escassas, pois há pouco material abordando a implementação do compilador, assim a equipe sentiu falta de suporte de implementação(como fórum).
